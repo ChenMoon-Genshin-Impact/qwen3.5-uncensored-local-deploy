@@ -1,0 +1,30 @@
+# llama.cpp Qwen3.5 Windows 部署依赖
+# Python 3.8.6+
+
+# 核心 API 框架
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# HTTP 客户端
+httpx==0.25.2
+requests==2.32.5
+
+# 数据验证
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# 环境变量
+python-dotenv==1.0.0
+
+# 日志
+python-json-logger==2.0.7
+
+# 系统工具
+psutil==5.9.6
+
+# 可选：WebSocket 支持
+python-socketio==5.9.0
+python-engineio==4.7.1
+
+# 可选：监控
+prometheus-client==0.19.0

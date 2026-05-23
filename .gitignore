@@ -1,0 +1,55 @@
+# 日志文件
+logs/
+*.log
+
+# 环境配置（包含个人路径）
+.env
+.env.local
+.env.*.local
+
+# Python 虚拟环境
+venv/
+env/
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# 模型文件（体积太大，用户需自行下载）
+models/*.gguf
+models/*.safetensors
+
+# 临时文件
+nul
+*.zip
+*.tar.gz
+llama-cpp-bin.zip
+fastapi-0.104.1-py3-none-any.whl
+fastapi.html
+
+# llama.cpp 二进制（用户需自行下载）
+bin/llama-b8591-bin-win-cuda-12.4-x64/
+bin/llama-b8595-bin-win-cuda-12.4-x64/
+bin/*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
