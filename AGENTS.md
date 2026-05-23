@@ -499,13 +499,48 @@ python -m pip install --upgrade pip
 ## 相关资源
 
 - **llama.cpp 官方文档**: https://github.com/ggerganov/llama.cpp
+
 - **Qwen 模型**: https://huggingface.co/Qwen
+
 - **CUDA 下载**: https://developer.nvidia.com/cuda-downloads
+
 - **项目文档**:
   - README.md - 项目主文档
   - README_WINDOWS.md - Windows 部署指南
   - QUICK_START.md - 快速开始指南
   - DEPLOYMENT_GUIDE.md - 详细部署指南
+
+     📦 开源前做了什么
+     │ 步骤 │ 操作                      │ 目的                   │
+     │ 1    │ 创建 linux/ 目录          │ 适配 Ubuntu/Linux 系统 │
+     │ 2    │ 创建 .gitignore           │ 排除不需要提交的文件   │
+     │ 3    │ 创建 .env.example         │ 给用户配置模板         │
+     │ 4    │ 创建 LICENSE              │ MIT 开源协议           │
+     │ 5    │ 删除 logs/、nul、*.zip 等 │ 清理敏感和临时文件     │
+     │ 6    │ git init                  │ 初始化本地 Git 仓库    │
+     │ 7    │ git add . + git commit    │ 提交所有文件           │
+
+     🚫 不会被提交的文件（已排除）
+     │ 文件/目录         │ 原因                      │
+     │ bin/              │ 二进制文件，用户自行下载  │
+     │ models/           │ 模型文件太大（几个 GB）   │
+     │ logs/             │ 包含个人路径，已删除      │
+     │ .env              │ 包含个人绝对路径          │
+     │ venv/             │ Python 虚拟环境，平台特定 │
+     │ nul、*.zip、*.whl │ 临时文件，已删除          │
+
+     ✅ 会被提交的文件
+     │ 文件/目录        │ 说明             │
+     │ .gitignore       │ Git 排除规则     │
+     │ .env.example     │ 配置模板         │
+     │ LICENSE          │ MIT 协议         │
+     │ README.md        │ 项目说明         │
+     │ api/main.py      │ FastAPI 代码     │
+     │ linux/           │ Ubuntu 启动脚本  │
+     │ *.bat            │ Windows 启动脚本 │
+     │ *.ps1            │ Windows 下载脚本 │
+     │ *.md             │ 文档             │
+     │ requirements.txt │ Python 依赖      │
 
 ---
 
